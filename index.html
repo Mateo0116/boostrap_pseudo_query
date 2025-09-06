@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">  
+</head>
+<body>
+    <!--carrusel -->
+    <div id="carouselExampleIndicators" class="carousel slide">
+    <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="4" aria-label="Slide 5"></button>
+    </div>
+    <div class="carousel-inner">
+        <div class="carousel-item active">
+            <img src="images/imagen1.jpg" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+           <img src="images/imagen2.jpg" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+            <img src="images/imagen3.jpg" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+            <img src="images/imagen4.jpg" class="d-block w-100" alt="...">
+        </div>
+        <div class="carousel-item">
+            <img src="images/imagen5.jpg" class="d-block w-100" alt="...">
+        </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+    </button>
+    </div>
+    <!-- barra de navegación -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#"></a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNavDropdown">
+        <ul class="navbar-nav">
+            <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Inicio</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="pseudo.html">pseudo ejercicios</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="examen1.html">Examen</a>
+            </li>
+            <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                Sección
+            </a>
+            <ul class="dropdown-menu">
+                <li><a class="dropdown-item" href="#">Dama</a></li>
+                <li><a class="dropdown-item" href="#">Caballero</a></li>
+                <li><a class="dropdown-item" href="#">Niños</a></li>
+            </ul>
+            </li>
+        </ul>
+        </div>
+    </div>
+    </nav>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Laboriosam voluptates ab nesciunt ea unde nihil ut, deleniti officiis laudantium rem nulla saepe, eligendi nam magni at, ratione incidunt sapiente iusto! Cupiditate fugit nemo consequuntur rem perferendis sit sint quisquam, est officia officiis ut quibusdam quaerat totam laboriosam veniam soluta vel ipsam explicabo? Perferendis, voluptatibus quas! Sequi esse cumque dolor? Hic voluptas minus officiis cumque ex nihil dignissimos corrupti, ullam itaque, quam voluptatum voluptates. Minima beatae quae vitae incidunt iusto amet ratione ut ipsa voluptates, eum repudiandae doloremque error aliquam nesciunt.</p>
+    <!-- contenedor principal -->
+    <div class="container ">
+        <!-- tres columnas -->
+        <div class="container text-center">
+            <div class="row align-items-center">
+                <div class="col-4">
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Cupiditate molestias neque dolorem eaque, voluptate tempore beatae consequatur sequi ratione architecto veniam suscipit quaerat non amet vitae totam labore tenetur vero odio officiis id illum ab! Voluptate molestias animi ex eligendi.</p>
+                </div>
+                <div class="col-6">
+                    <img src="images/imagen6.jpg" class="img-fluid" alt="Animal salvaje">
+                </div>
+                <div class="col-2">
+                    <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Suscipit obcaecati veniam repudiandae, voluptatum totam explicabo distinctio nisi quisquam! Cumque, eveniet!</p>
+                </div>
+            </div>
+        </div>
+        <!-- dos columnas -->
+        <div class="container text-center">
+            <div class="row align-items-center">
+                <div class="col-5">
+                   <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque cum saepe illo id magnam libero accusantium sequi iure quae fugiat dolor harum, molestiae in aliquam blanditiis pariatur placeat facilis et! Amet perspiciatis provident vero fuga?</p>
+                </div>
+                <div class="col-7">
+                    <iframe class="videoy" src="https://www.youtube.com/embed/Q8meex0f3c8?si=yMg7RAOfvWKPs4yn" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                </div>
+        
+            </div>
+        </div>
+        <!-- acordeon -->
+         <div class="accordion" id="accordionExample">
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                Gabriel García Marquez
+            </button>
+            </h2>
+            <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+                <strong>This is the first item’s accordion body.</strong> It is shown by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+            </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                Rafael Pombo
+            </button>
+            </h2>
+            <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+                <strong>This is the second item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+            </div>
+            </div>
+        </div>
+        <div class="accordion-item">
+            <h2 class="accordion-header">
+            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                Jorge Isaac
+            </button>
+            </h2>
+            <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+            <div class="accordion-body">
+                <strong>This is the third item’s accordion body.</strong> It is hidden by default, until the collapse plugin adds the appropriate classes that we use to style each element. These classes control the overall appearance, as well as the showing and hiding via CSS transitions. You can modify any of this with custom CSS or overriding our default variables. It’s also worth noting that just about any HTML can go within the <code>.accordion-body</code>, though the transition does limit overflow.
+                <p><a href="https://es.wikipedia.org/wiki/Jorge_Isaacs" target="_blank">Ir a su biografía</a></p>
+            </div>
+            </div>
+        </div>
+        </div>
+        <!-- tres columnas y tres tarjetas -->
+        <div class="container text-center">
+        <div class="row align-items-center">
+            <div class="col">
+                <div class="card" style="width: 18rem;">
+                <img src="images/logo-exito.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Exito</h5>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    <a href="https://www.exito.com/" target="_blank" class="btn btn-primary">Ir al sitio...</a>
+                </div>
+                </div>
+            </div>
+            <div class="col">
+                <div class="card" style="width: 18rem;">
+                <img src="images/logo-homecenter.png" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">HomeCenter</h5>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    <a href="https://www.homecenter.com.co/homecenter-co/" target="_blank" class="btn btn-primary">Ir al sitio..e</a>
+                </div>
+                </div>
+            
+            </div>
+            <div class="col">
+                <div class="card" style="width: 18rem;">
+                <img src="images/carulla.jfif" class="card-img-top" alt="...">
+                <div class="card-body">
+                    <h5 class="card-title">Carulla</h5>
+                    <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
+                    <a href="https://www.carulla.com/" target="_blank" class="btn btn-primary">Ir al sitio...</a>
+                </div>
+                </div>
+            
+            </div>
+        </div>
+        </div>
+        <!-- ventana modal -->
+        <h2>Poema de Mario Benedetti</h2>
+        <!-- Button trigger modal -->
+<button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">
+  Poema Mario
+</button>
+
+        <!-- Modal -->
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+        <div class="modal-dialog">
+            <div class="modal-content">
+            <div class="modal-header">
+                <h1 class="modal-title fs-5" id="exampleModalLabel">Modal title</h1>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body">
+                <pre>
+                Tus manos son mi caricia
+                mis acordes cotidianos
+                te quiero porque tus manos
+                trabajan por la justicia
+
+                si te quiero es porque sos
+                mi amor mi cómplice y todo
+                y en la calle codo a codo
+                somos mucho más que dos
+
+                tus ojos son mi conjuro
+                contra la mala jornada
+                te quiero por tu mirada
+                que mira y siembra futuro
+
+                tu boca que es tuya y mía
+                tu boca no se equivoca
+                te quiero porque tu boca
+                sabe gritar rebeldía
+
+                si te quiero es porque sos
+                mi amor mi cómplice y todo
+                y en la calle codo a codo
+                somos mucho más que dos
+
+                y por tu rostro sincero
+                y tu paso vagabundo
+                y tu llanto por el mundo
+                porque sos pueblo te quiero
+
+                y porque amor no es aureola
+                ni cándida moraleja
+                y porque somos pareja
+                que sabe que no está sola
+
+                te quiero en mi paraíso
+                es decir que en mi país
+                la gente viva feliz
+                aunque no tenga permiso
+
+                si te quiero es porque sos
+                mi amor mi cómplice y todo
+                y en la calle codo a codo
+                somos mucho más que dos.
+                </pre>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+               
+            </div>
+            </div>
+        </div>
+        </div>
+      
+
+
+  
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.min.js" integrity="sha384-7qAoOXltbVP82dhxHAUje59V5r2YsVfBafyUDxEdApLPmcdhBPg1DKg1ERo0BZlK" crossorigin="anonymous"></script>
+</body>
+</html>

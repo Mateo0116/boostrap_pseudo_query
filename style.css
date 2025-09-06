@@ -1,0 +1,70 @@
+html{
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+body{
+    margin-left: 60px;
+    margin-right: 60px;
+}
+
+.carousel-inner{
+    height: 235px;
+}
+
+.videoy{
+    width: 90%;
+    margin: 20px auto;
+    aspect-ratio: 16 / 9;
+}
+
+/*  Estilo para la hoja pseudo */
+
+.botones{
+    display: flex;
+    justify-content: center;
+    gap: 1.25rem;
+}
+
+.boton{
+    background-color: rgb(226, 226, 245);
+    border-radius: 15px;
+    padding: 12px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.boton:hover{
+    background-color: beige;
+    color: black;
+    
+}
+
+.boton:active{
+    transform: scale(1.5);
+    background-color: bisque;
+}
+
+.botones a{
+    text-decoration: none;
+}
+
+#parrafo1:target{
+    background-color: azure;
+}
+
+#parrafo2:target{
+    background-color: brown;
+}
+
+#parrafo3:target{
+    background-color: blueviolet;
+}
+
+.Lista{
+    list-style: none;
+}
+
+.Lista li::before{
+    content: "👍";
+    margin-right: 20px;
+}
